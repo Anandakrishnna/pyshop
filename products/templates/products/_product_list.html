@@ -1,0 +1,28 @@
+{% if products %}
+<table>
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Stock</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for product in products %}
+        <tr>
+            <td>{{ product.name }}</td>
+            <td>${{ product.price }}</td>
+            <td>
+                {% if product.stock > 0 %}
+                    {{ product.stock }} in stock
+                {% else %}
+                    Out of stock
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>No products are available yet. Add products from the <a href="{% url 'admin:index' %}">Admin Dashboard</a>.</p>
+{% endif %}
