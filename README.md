@@ -105,7 +105,3 @@ pyshop/
 ```bash
 python manage.py test
 ```
-
-## Future Enhancements
-
-Planned extensions outlined in [pyshop/prd.md](pyshop/prd.md) include product details, categories, interactive shopping cart functionality, customer authentication, and checkout/order management.
